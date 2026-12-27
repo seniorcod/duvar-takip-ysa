@@ -1,0 +1,9 @@
+# Test edilen ortam: Python 3.13 (Linux; macOS Apple Silicon için Python 3.12/3.13
+# wheel'leri doğrulandı). Python 3.11'de numpy 2.5.3 kurulamaz -> Python 3.13 kullanın.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+streamlit==1.67.0
+pygame==2.6.1

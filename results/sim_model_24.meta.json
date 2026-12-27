@@ -1,0 +1,17 @@
+{
+  "inputs": 24,
+  "config": {
+    "hidden": [
+      48
+    ],
+    "lr": 0.1,
+    "momentum": 0.5,
+    "epochs": 300,
+    "activation": "logistic",
+    "batch_size": 32,
+    "early_stopping": false,
+    "topology": "24-48-4"
+  },
+  "data_sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+  "sklearn": "1.9.1"
+}

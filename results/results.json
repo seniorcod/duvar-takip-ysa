@@ -1,0 +1,1881 @@
+{
+  "summary": {
+    "n_samples": 5456,
+    "n_features": 24,
+    "class_counts": {
+      "İleri Git": 2205,
+      "Hafif Sağa Dön": 826,
+      "Keskin Sağa Dön": 2097,
+      "Hafif Sola Dön": 328
+    },
+    "feature_min": 0.34,
+    "feature_max": 5.087,
+    "data_sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00"
+  },
+  "single_layer": [
+    {
+      "model": "Perceptron (tek katman)",
+      "accuracy": 61.6,
+      "acc_std": 2.17,
+      "f1_macro": 55.74,
+      "kappa": 0.4133,
+      "seconds": 1.2
+    },
+    {
+      "model": "ADALINE (tek katman)",
+      "accuracy": 64.48,
+      "acc_std": 1.26,
+      "f1_macro": 50.83,
+      "kappa": 0.4301,
+      "seconds": 0.2
+    },
+    {
+      "model": "Gizli katmansız ağ (softmax çıkış)",
+      "accuracy": 69.17,
+      "acc_std": 2.41,
+      "f1_macro": 65.35,
+      "kappa": 0.5327,
+      "seconds": 24.0
+    }
+  ],
+  "topology": [
+    {
+      "topology": "24-6-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 86.03,
+      "acc_std": 1.22,
+      "f1_macro": 84.55,
+      "kappa": 0.7898,
+      "seconds": 16.8
+    },
+    {
+      "topology": "24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 91.75,
+      "acc_std": 0.98,
+      "f1_macro": 90.3,
+      "kappa": 0.8753,
+      "seconds": 17.0
+    },
+    {
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 91.79,
+      "acc_std": 0.77,
+      "f1_macro": 90.79,
+      "kappa": 0.8759,
+      "seconds": 18.5
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.83,
+      "acc_std": 0.88,
+      "f1_macro": 91.92,
+      "kappa": 0.8917,
+      "seconds": 19.0
+    },
+    {
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.65,
+      "acc_std": 0.73,
+      "f1_macro": 91.95,
+      "kappa": 0.889,
+      "seconds": 22.8
+    },
+    {
+      "topology": "24-24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 91.95,
+      "acc_std": 1.02,
+      "f1_macro": 91.31,
+      "kappa": 0.8785,
+      "seconds": 21.7
+    },
+    {
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.08,
+      "acc_std": 1.07,
+      "f1_macro": 91.38,
+      "kappa": 0.8805,
+      "seconds": 25.0
+    },
+    {
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.72,
+      "acc_std": 1.0,
+      "f1_macro": 92.27,
+      "kappa": 0.8904,
+      "seconds": 34.4
+    }
+  ],
+  "lr_momentum": [
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.01,
+      "momentum": 0.0,
+      "epochs": 300,
+      "accuracy": 82.88,
+      "acc_std": 0.81,
+      "f1_macro": 81.2,
+      "kappa": 0.7397,
+      "seconds": 19.6
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.01,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 88.89,
+      "acc_std": 0.62,
+      "f1_macro": 87.73,
+      "kappa": 0.8319,
+      "seconds": 19.4
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.01,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.14,
+      "acc_std": 1.08,
+      "f1_macro": 92.03,
+      "kappa": 0.8964,
+      "seconds": 18.8
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.0,
+      "epochs": 300,
+      "accuracy": 92.41,
+      "acc_std": 0.82,
+      "f1_macro": 91.26,
+      "kappa": 0.8851,
+      "seconds": 19.8
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.27,
+      "acc_std": 0.8,
+      "f1_macro": 92.23,
+      "kappa": 0.8983,
+      "seconds": 18.9
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.26,
+      "acc_std": 1.03,
+      "f1_macro": 92.67,
+      "kappa": 0.8981,
+      "seconds": 18.6
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.0,
+      "epochs": 300,
+      "accuracy": 93.33,
+      "acc_std": 0.87,
+      "f1_macro": 92.33,
+      "kappa": 0.8992,
+      "seconds": 19.0
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.71,
+      "acc_std": 1.08,
+      "f1_macro": 92.74,
+      "kappa": 0.905,
+      "seconds": 18.8
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.83,
+      "acc_std": 0.88,
+      "f1_macro": 91.92,
+      "kappa": 0.8917,
+      "seconds": 18.3
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.0,
+      "epochs": 300,
+      "accuracy": 93.24,
+      "acc_std": 0.86,
+      "f1_macro": 92.15,
+      "kappa": 0.8978,
+      "seconds": 18.7
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.69,
+      "acc_std": 0.72,
+      "f1_macro": 91.56,
+      "kappa": 0.8895,
+      "seconds": 19.4
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.21,
+      "acc_std": 0.65,
+      "f1_macro": 91.5,
+      "kappa": 0.8821,
+      "seconds": 20.2
+    }
+  ],
+  "activation": [
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.71,
+      "acc_std": 1.08,
+      "f1_macro": 92.74,
+      "kappa": 0.905,
+      "seconds": 19.8
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "tanh",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 91.5,
+      "acc_std": 1.11,
+      "f1_macro": 90.42,
+      "kappa": 0.8715,
+      "seconds": 18.1
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "relu",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.54,
+      "acc_std": 0.88,
+      "f1_macro": 91.65,
+      "kappa": 0.8869,
+      "seconds": 18.9
+    }
+  ],
+  "epochs": [
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 50,
+      "accuracy": 90.43,
+      "acc_std": 1.13,
+      "f1_macro": 89.35,
+      "kappa": 0.8558,
+      "seconds": 3.3
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 100,
+      "accuracy": 92.49,
+      "acc_std": 0.97,
+      "f1_macro": 91.42,
+      "kappa": 0.8863,
+      "seconds": 6.2
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200,
+      "accuracy": 93.47,
+      "acc_std": 1.19,
+      "f1_macro": 92.51,
+      "kappa": 0.9017,
+      "seconds": 12.8
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.71,
+      "acc_std": 1.08,
+      "f1_macro": 92.74,
+      "kappa": 0.905,
+      "seconds": 18.1
+    },
+    {
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.51,
+      "acc_std": 1.03,
+      "f1_macro": 92.52,
+      "kappa": 0.902,
+      "seconds": 32.2
+    }
+  ],
+  "scenarios_all": [
+    {
+      "scenario": "train",
+      "network": 1,
+      "topology": "24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 95.91,
+      "acc_std": 0.0,
+      "f1_macro": 95.64,
+      "kappa": 0.9382
+    },
+    {
+      "scenario": "cv5",
+      "network": 1,
+      "topology": "24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.09,
+      "acc_std": 0.83,
+      "f1_macro": 91.87,
+      "kappa": 0.8954
+    },
+    {
+      "scenario": "cv10",
+      "network": 1,
+      "topology": "24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.0,
+      "acc_std": 0.74,
+      "f1_macro": 91.98,
+      "kappa": 0.8941
+    },
+    {
+      "scenario": "split80",
+      "network": 1,
+      "topology": "24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.0,
+      "acc_std": 0.74,
+      "f1_macro": 91.68,
+      "kappa": 0.8943
+    },
+    {
+      "scenario": "train",
+      "network": 2,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 98.33,
+      "acc_std": 0.0,
+      "f1_macro": 98.21,
+      "kappa": 0.9748
+    },
+    {
+      "scenario": "cv5",
+      "network": 2,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.47,
+      "acc_std": 1.16,
+      "f1_macro": 91.67,
+      "kappa": 0.8861
+    },
+    {
+      "scenario": "cv10",
+      "network": 2,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.11,
+      "acc_std": 1.35,
+      "f1_macro": 92.21,
+      "kappa": 0.8957
+    },
+    {
+      "scenario": "split80",
+      "network": 2,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.15,
+      "acc_std": 0.29,
+      "f1_macro": 91.96,
+      "kappa": 0.8964
+    },
+    {
+      "scenario": "train",
+      "network": 3,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.08,
+      "acc_std": 0.0,
+      "f1_macro": 99.06,
+      "kappa": 0.9862
+    },
+    {
+      "scenario": "cv5",
+      "network": 3,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 91.79,
+      "acc_std": 0.77,
+      "f1_macro": 90.79,
+      "kappa": 0.8759
+    },
+    {
+      "scenario": "cv10",
+      "network": 3,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.36,
+      "acc_std": 1.13,
+      "f1_macro": 91.64,
+      "kappa": 0.8843
+    },
+    {
+      "scenario": "split80",
+      "network": 3,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.01,
+      "acc_std": 0.69,
+      "f1_macro": 90.81,
+      "kappa": 0.8793
+    },
+    {
+      "scenario": "train",
+      "network": 4,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 98.31,
+      "acc_std": 0.0,
+      "f1_macro": 98.41,
+      "kappa": 0.9746
+    },
+    {
+      "scenario": "cv5",
+      "network": 4,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 91.99,
+      "acc_std": 0.5,
+      "f1_macro": 91.32,
+      "kappa": 0.879
+    },
+    {
+      "scenario": "cv10",
+      "network": 4,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.87,
+      "acc_std": 1.07,
+      "f1_macro": 91.97,
+      "kappa": 0.8922
+    },
+    {
+      "scenario": "split80",
+      "network": 4,
+      "topology": "24-24-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.45,
+      "acc_std": 0.88,
+      "f1_macro": 91.7,
+      "kappa": 0.886
+    },
+    {
+      "scenario": "train",
+      "network": 5,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 98.46,
+      "acc_std": 0.0,
+      "f1_macro": 98.4,
+      "kappa": 0.9767
+    },
+    {
+      "scenario": "cv5",
+      "network": 5,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.27,
+      "acc_std": 0.8,
+      "f1_macro": 92.23,
+      "kappa": 0.8983
+    },
+    {
+      "scenario": "cv10",
+      "network": 5,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.94,
+      "acc_std": 1.12,
+      "f1_macro": 92.15,
+      "kappa": 0.8934
+    },
+    {
+      "scenario": "split80",
+      "network": 5,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.7,
+      "acc_std": 0.66,
+      "f1_macro": 92.77,
+      "kappa": 0.9047
+    },
+    {
+      "scenario": "train",
+      "network": 6,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 99.27,
+      "acc_std": 0.0,
+      "f1_macro": 99.29,
+      "kappa": 0.9889
+    },
+    {
+      "scenario": "cv5",
+      "network": 6,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.71,
+      "acc_std": 1.08,
+      "f1_macro": 92.74,
+      "kappa": 0.905
+    },
+    {
+      "scenario": "cv10",
+      "network": 6,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.79,
+      "acc_std": 1.31,
+      "f1_macro": 93.06,
+      "kappa": 0.9061
+    },
+    {
+      "scenario": "split80",
+      "network": 6,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.96,
+      "acc_std": 0.68,
+      "f1_macro": 93.13,
+      "kappa": 0.9086
+    },
+    {
+      "scenario": "train",
+      "network": 7,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.34,
+      "acc_std": 0.0,
+      "f1_macro": 99.43,
+      "kappa": 0.99
+    },
+    {
+      "scenario": "cv5",
+      "network": 7,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.83,
+      "acc_std": 0.88,
+      "f1_macro": 91.92,
+      "kappa": 0.8917
+    },
+    {
+      "scenario": "cv10",
+      "network": 7,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.09,
+      "acc_std": 1.27,
+      "f1_macro": 92.36,
+      "kappa": 0.8958
+    },
+    {
+      "scenario": "split80",
+      "network": 7,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.75,
+      "acc_std": 0.6,
+      "f1_macro": 91.98,
+      "kappa": 0.8904
+    },
+    {
+      "scenario": "train",
+      "network": 8,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 99.38,
+      "acc_std": 0.0,
+      "f1_macro": 99.41,
+      "kappa": 0.9906
+    },
+    {
+      "scenario": "cv5",
+      "network": 8,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.69,
+      "acc_std": 0.72,
+      "f1_macro": 91.56,
+      "kappa": 0.8895
+    },
+    {
+      "scenario": "cv10",
+      "network": 8,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.42,
+      "acc_std": 1.03,
+      "f1_macro": 92.42,
+      "kappa": 0.9006
+    },
+    {
+      "scenario": "split80",
+      "network": 8,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.26,
+      "acc_std": 0.71,
+      "f1_macro": 92.75,
+      "kappa": 0.8981
+    },
+    {
+      "scenario": "train",
+      "network": 9,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200,
+      "accuracy": 98.61,
+      "acc_std": 0.0,
+      "f1_macro": 98.55,
+      "kappa": 0.9789
+    },
+    {
+      "scenario": "cv5",
+      "network": 9,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200,
+      "accuracy": 93.47,
+      "acc_std": 1.19,
+      "f1_macro": 92.51,
+      "kappa": 0.9017
+    },
+    {
+      "scenario": "cv10",
+      "network": 9,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200,
+      "accuracy": 93.49,
+      "acc_std": 1.63,
+      "f1_macro": 92.76,
+      "kappa": 0.9017
+    },
+    {
+      "scenario": "split80",
+      "network": 9,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200,
+      "accuracy": 93.96,
+      "acc_std": 1.09,
+      "f1_macro": 93.06,
+      "kappa": 0.9086
+    },
+    {
+      "scenario": "train",
+      "network": 10,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 99.56,
+      "acc_std": 0.0,
+      "f1_macro": 99.59,
+      "kappa": 0.9934
+    },
+    {
+      "scenario": "cv5",
+      "network": 10,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.51,
+      "acc_std": 1.03,
+      "f1_macro": 92.52,
+      "kappa": 0.902
+    },
+    {
+      "scenario": "cv10",
+      "network": 10,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.64,
+      "acc_std": 1.39,
+      "f1_macro": 92.81,
+      "kappa": 0.904
+    },
+    {
+      "scenario": "split80",
+      "network": 10,
+      "topology": "24-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.94,
+      "acc_std": 0.51,
+      "f1_macro": 93.21,
+      "kappa": 0.9083
+    },
+    {
+      "scenario": "train",
+      "network": 11,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 99.32,
+      "acc_std": 0.0,
+      "f1_macro": 99.33,
+      "kappa": 0.9898
+    },
+    {
+      "scenario": "cv5",
+      "network": 11,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.42,
+      "acc_std": 1.11,
+      "f1_macro": 92.88,
+      "kappa": 0.9005
+    },
+    {
+      "scenario": "cv10",
+      "network": 11,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.27,
+      "acc_std": 1.51,
+      "f1_macro": 92.43,
+      "kappa": 0.8985
+    },
+    {
+      "scenario": "split80",
+      "network": 11,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.52,
+      "acc_std": 0.7,
+      "f1_macro": 92.59,
+      "kappa": 0.9019
+    },
+    {
+      "scenario": "train",
+      "network": 12,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.63,
+      "acc_std": 0.0,
+      "f1_macro": 99.66,
+      "kappa": 0.9945
+    },
+    {
+      "scenario": "cv5",
+      "network": 12,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.04,
+      "acc_std": 0.77,
+      "f1_macro": 92.11,
+      "kappa": 0.8948
+    },
+    {
+      "scenario": "cv10",
+      "network": 12,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.4,
+      "acc_std": 1.33,
+      "f1_macro": 92.68,
+      "kappa": 0.9004
+    },
+    {
+      "scenario": "split80",
+      "network": 12,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.26,
+      "acc_std": 0.57,
+      "f1_macro": 92.46,
+      "kappa": 0.898
+    },
+    {
+      "scenario": "train",
+      "network": 13,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.6,
+      "acc_std": 0.0,
+      "f1_macro": 99.63,
+      "kappa": 0.9939
+    },
+    {
+      "scenario": "cv5",
+      "network": 13,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.65,
+      "acc_std": 0.73,
+      "f1_macro": 91.95,
+      "kappa": 0.889
+    },
+    {
+      "scenario": "cv10",
+      "network": 13,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.25,
+      "acc_std": 1.12,
+      "f1_macro": 92.39,
+      "kappa": 0.8982
+    },
+    {
+      "scenario": "split80",
+      "network": 13,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.84,
+      "acc_std": 0.42,
+      "f1_macro": 91.91,
+      "kappa": 0.8917
+    },
+    {
+      "scenario": "train",
+      "network": 14,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 99.63,
+      "acc_std": 0.0,
+      "f1_macro": 99.68,
+      "kappa": 0.9945
+    },
+    {
+      "scenario": "cv5",
+      "network": 14,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.03,
+      "acc_std": 1.22,
+      "f1_macro": 92.47,
+      "kappa": 0.8948
+    },
+    {
+      "scenario": "cv10",
+      "network": 14,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.2,
+      "acc_std": 1.5,
+      "f1_macro": 92.37,
+      "kappa": 0.8973
+    },
+    {
+      "scenario": "split80",
+      "network": 14,
+      "topology": "24-96-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.53,
+      "acc_std": 0.5,
+      "f1_macro": 92.6,
+      "kappa": 0.9021
+    },
+    {
+      "scenario": "train",
+      "network": 15,
+      "topology": "24-24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 98.94,
+      "acc_std": 0.0,
+      "f1_macro": 98.91,
+      "kappa": 0.984
+    },
+    {
+      "scenario": "cv5",
+      "network": 15,
+      "topology": "24-24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.98,
+      "acc_std": 0.59,
+      "f1_macro": 92.31,
+      "kappa": 0.8938
+    },
+    {
+      "scenario": "cv10",
+      "network": 15,
+      "topology": "24-24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.57,
+      "acc_std": 1.52,
+      "f1_macro": 92.99,
+      "kappa": 0.9028
+    },
+    {
+      "scenario": "split80",
+      "network": 15,
+      "topology": "24-24-12-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.95,
+      "acc_std": 0.45,
+      "f1_macro": 91.98,
+      "kappa": 0.8935
+    },
+    {
+      "scenario": "train",
+      "network": 16,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 99.47,
+      "acc_std": 0.0,
+      "f1_macro": 99.47,
+      "kappa": 0.992
+    },
+    {
+      "scenario": "cv5",
+      "network": 16,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.45,
+      "acc_std": 0.79,
+      "f1_macro": 91.86,
+      "kappa": 0.8857
+    },
+    {
+      "scenario": "cv10",
+      "network": 16,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 92.85,
+      "acc_std": 1.43,
+      "f1_macro": 92.36,
+      "kappa": 0.8921
+    },
+    {
+      "scenario": "split80",
+      "network": 16,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.11,
+      "acc_std": 0.6,
+      "f1_macro": 92.58,
+      "kappa": 0.8959
+    },
+    {
+      "scenario": "train",
+      "network": 17,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.4,
+      "acc_std": 0.0,
+      "f1_macro": 99.4,
+      "kappa": 0.9909
+    },
+    {
+      "scenario": "cv5",
+      "network": 17,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.08,
+      "acc_std": 1.07,
+      "f1_macro": 91.38,
+      "kappa": 0.8805
+    },
+    {
+      "scenario": "cv10",
+      "network": 17,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.5,
+      "acc_std": 1.14,
+      "f1_macro": 92.36,
+      "kappa": 0.8869
+    },
+    {
+      "scenario": "split80",
+      "network": 17,
+      "topology": "24-48-24-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.47,
+      "acc_std": 0.48,
+      "f1_macro": 91.79,
+      "kappa": 0.8865
+    },
+    {
+      "scenario": "train",
+      "network": 18,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 98.88,
+      "acc_std": 0.0,
+      "f1_macro": 98.83,
+      "kappa": 0.9832
+    },
+    {
+      "scenario": "cv5",
+      "network": 18,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.07,
+      "acc_std": 0.72,
+      "f1_macro": 92.39,
+      "kappa": 0.8954
+    },
+    {
+      "scenario": "cv10",
+      "network": 18,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.84,
+      "acc_std": 1.54,
+      "f1_macro": 93.32,
+      "kappa": 0.907
+    },
+    {
+      "scenario": "split80",
+      "network": 18,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300,
+      "accuracy": 93.44,
+      "acc_std": 0.36,
+      "f1_macro": 92.89,
+      "kappa": 0.9011
+    },
+    {
+      "scenario": "train",
+      "network": 19,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 99.43,
+      "acc_std": 0.0,
+      "f1_macro": 99.44,
+      "kappa": 0.9914
+    },
+    {
+      "scenario": "cv5",
+      "network": 19,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.92,
+      "acc_std": 1.12,
+      "f1_macro": 92.46,
+      "kappa": 0.8933
+    },
+    {
+      "scenario": "cv10",
+      "network": 19,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 93.35,
+      "acc_std": 1.47,
+      "f1_macro": 92.81,
+      "kappa": 0.8998
+    },
+    {
+      "scenario": "split80",
+      "network": 19,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300,
+      "accuracy": 92.84,
+      "acc_std": 0.57,
+      "f1_macro": 92.07,
+      "kappa": 0.8918
+    },
+    {
+      "scenario": "train",
+      "network": 20,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 99.56,
+      "acc_std": 0.0,
+      "f1_macro": 99.58,
+      "kappa": 0.9934
+    },
+    {
+      "scenario": "cv5",
+      "network": 20,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.18,
+      "acc_std": 1.06,
+      "f1_macro": 92.48,
+      "kappa": 0.8969
+    },
+    {
+      "scenario": "cv10",
+      "network": 20,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.73,
+      "acc_std": 1.36,
+      "f1_macro": 93.17,
+      "kappa": 0.9054
+    },
+    {
+      "scenario": "split80",
+      "network": 20,
+      "topology": "24-96-48-4",
+      "activation": "logistic",
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500,
+      "accuracy": 93.06,
+      "acc_std": 0.65,
+      "f1_macro": 92.39,
+      "kappa": 0.8953
+    }
+  ],
+  "scenario_best": {
+    "train": {
+      "network": 14,
+      "config": {
+        "hidden": [
+          96
+        ],
+        "lr": 0.1,
+        "momentum": 0.5,
+        "epochs": 500,
+        "activation": "logistic",
+        "batch_size": 32,
+        "early_stopping": false,
+        "topology": "24-96-4"
+      },
+      "metrics": {
+        "accuracy": 99.63,
+        "precision_macro": 99.62,
+        "recall_macro": 99.75,
+        "f1_macro": 99.68,
+        "kappa": 0.9945
+      },
+      "std": {
+        "accuracy": 0.0,
+        "precision_macro": 0.0,
+        "recall_macro": 0.0,
+        "f1_macro": 0.0,
+        "kappa": 0.0
+      },
+      "per_run_accuracy": [
+        99.63
+      ],
+      "confusion": [
+        [
+          2187,
+          7,
+          11,
+          0
+        ],
+        [
+          1,
+          825,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2096,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          328
+        ]
+      ]
+    },
+    "cv5": {
+      "network": 6,
+      "config": {
+        "hidden": [
+          48
+        ],
+        "lr": 0.1,
+        "momentum": 0.5,
+        "epochs": 300,
+        "activation": "logistic",
+        "batch_size": 32,
+        "early_stopping": false,
+        "topology": "24-48-4"
+      },
+      "metrics": {
+        "accuracy": 93.71,
+        "precision_macro": 93.02,
+        "recall_macro": 92.5,
+        "f1_macro": 92.74,
+        "kappa": 0.905
+      },
+      "std": {
+        "accuracy": 1.08,
+        "precision_macro": 1.58,
+        "recall_macro": 0.87,
+        "f1_macro": 1.21,
+        "kappa": 1.63
+      },
+      "per_run_accuracy": [
+        94.96,
+        93.86,
+        92.76,
+        94.78,
+        92.21
+      ],
+      "confusion": [
+        [
+          2069,
+          52,
+          69,
+          15
+        ],
+        [
+          71,
+          748,
+          7,
+          0
+        ],
+        [
+          71,
+          13,
+          2000,
+          13
+        ],
+        [
+          23,
+          0,
+          9,
+          296
+        ]
+      ]
+    },
+    "cv10": {
+      "network": 18,
+      "config": {
+        "hidden": [
+          96,
+          48
+        ],
+        "lr": 0.1,
+        "momentum": 0.5,
+        "epochs": 300,
+        "activation": "logistic",
+        "batch_size": 32,
+        "early_stopping": false,
+        "topology": "24-96-48-4"
+      },
+      "metrics": {
+        "accuracy": 93.84,
+        "precision_macro": 93.37,
+        "recall_macro": 93.35,
+        "f1_macro": 93.32,
+        "kappa": 0.907
+      },
+      "std": {
+        "accuracy": 1.54,
+        "precision_macro": 1.98,
+        "recall_macro": 2.12,
+        "f1_macro": 1.96,
+        "kappa": 2.33
+      },
+      "per_run_accuracy": [
+        94.14,
+        95.24,
+        93.77,
+        95.97,
+        93.41,
+        94.69,
+        93.21,
+        94.31,
+        93.76,
+        89.91
+      ],
+      "confusion": [
+        [
+          2059,
+          57,
+          79,
+          10
+        ],
+        [
+          63,
+          758,
+          5,
+          0
+        ],
+        [
+          73,
+          12,
+          1998,
+          14
+        ],
+        [
+          15,
+          0,
+          8,
+          305
+        ]
+      ]
+    },
+    "split80": {
+      "network": 6,
+      "config": {
+        "hidden": [
+          48
+        ],
+        "lr": 0.1,
+        "momentum": 0.5,
+        "epochs": 300,
+        "activation": "logistic",
+        "batch_size": 32,
+        "early_stopping": false,
+        "topology": "24-48-4"
+      },
+      "metrics": {
+        "accuracy": 93.96,
+        "precision_macro": 93.61,
+        "recall_macro": 92.74,
+        "f1_macro": 93.13,
+        "kappa": 0.9086
+      },
+      "std": {
+        "accuracy": 0.68,
+        "precision_macro": 0.74,
+        "recall_macro": 1.89,
+        "f1_macro": 1.29,
+        "kappa": 1.05
+      },
+      "per_run_accuracy": [
+        93.5,
+        93.86,
+        94.41,
+        94.96,
+        93.04
+      ],
+      "confusion": [
+        [
+          2067,
+          54,
+          69,
+          15
+        ],
+        [
+          63,
+          754,
+          8,
+          0
+        ],
+        [
+          75,
+          6,
+          2012,
+          7
+        ],
+        [
+          22,
+          0,
+          11,
+          297
+        ]
+      ]
+    }
+  },
+  "final_config": {
+    "hidden": [
+      96,
+      48
+    ],
+    "lr": 0.1,
+    "momentum": 0.5,
+    "epochs": 300,
+    "activation": "logistic",
+    "batch_size": 32,
+    "early_stopping": false,
+    "topology": "24-96-48-4"
+  },
+  "quick": false,
+  "scenario_networks": [
+    {
+      "network": 1,
+      "hidden": [
+        12
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 2,
+      "hidden": [
+        24
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 3,
+      "hidden": [
+        24
+      ],
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 4,
+      "hidden": [
+        24
+      ],
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 5,
+      "hidden": [
+        48
+      ],
+      "lr": 0.05,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 6,
+      "hidden": [
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 7,
+      "hidden": [
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 8,
+      "hidden": [
+        48
+      ],
+      "lr": 0.3,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 9,
+      "hidden": [
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 200
+    },
+    {
+      "network": 10,
+      "hidden": [
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500
+    },
+    {
+      "network": 11,
+      "hidden": [
+        96
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 12,
+      "hidden": [
+        96
+      ],
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 13,
+      "hidden": [
+        96
+      ],
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 14,
+      "hidden": [
+        96
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500
+    },
+    {
+      "network": 15,
+      "hidden": [
+        24,
+        12
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 16,
+      "hidden": [
+        48,
+        24
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 17,
+      "hidden": [
+        48,
+        24
+      ],
+      "lr": 0.1,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 18,
+      "hidden": [
+        96,
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 300
+    },
+    {
+      "network": 19,
+      "hidden": [
+        96,
+        48
+      ],
+      "lr": 0.05,
+      "momentum": 0.9,
+      "epochs": 300
+    },
+    {
+      "network": 20,
+      "hidden": [
+        96,
+        48
+      ],
+      "lr": 0.1,
+      "momentum": 0.5,
+      "epochs": 500
+    }
+  ]
+}

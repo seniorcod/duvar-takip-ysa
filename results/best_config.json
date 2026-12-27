@@ -1,0 +1,13 @@
+{
+  "hidden": [
+    96,
+    48
+  ],
+  "lr": 0.1,
+  "momentum": 0.5,
+  "epochs": 300,
+  "activation": "logistic",
+  "batch_size": 32,
+  "early_stopping": false,
+  "topology": "24-96-48-4"
+}

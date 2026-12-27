@@ -1,0 +1,4 @@
+model,accuracy,acc_std,f1_macro,kappa,seconds
+Perceptron (tek katman),61.6,2.17,55.74,0.4133,1.2
+ADALINE (tek katman),64.48,1.26,50.83,0.4301,0.2
+Gizli katmansız ağ (softmax çıkış),69.17,2.41,65.35,0.5327,24.0
